@@ -1,0 +1,58 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+    --app-accent: #2563eb;
+    --app-bg: #f4f6f9;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--app-bg);
+    color: #17212b;
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.navbar .nav-link.active {
+    color: var(--app-accent) !important;
+    font-weight: 600;
+}
+
+.app-card {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.app-card .card-header {
+    background: transparent;
+    border-bottom: 1px solid #eef1f5;
+    font-weight: 600;
+}
+
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.code-key {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.86rem;
+}
+
+.field-error {
+    color: #dc2626;
+    display: block;
+    font-size: 0.85rem;
+}
