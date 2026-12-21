@@ -1,0 +1,19 @@
+category_label,weekly_sales_qty,remaining_stock,turnover_rate,demand_trend_pct,margin_pct,restock_label,split_usage
+Bahan Pokok,115,12,9.5833,24.0,19.0,restock_tinggi,train
+Bahan Pokok,105,16,6.5625,20.0,18.0,restock_tinggi,train
+Minuman,58,20,2.9000,26.0,27.0,restock_tinggi,train
+Snack,52,22,2.3636,18.0,29.0,restock_tinggi,train
+Bahan Pokok,60,95,0.6316,5.0,20.0,stok_aman,train
+Minuman,45,85,0.5294,4.0,28.0,stok_aman,train
+Minuman,50,92,0.5435,6.0,30.0,stok_aman,train
+Snack,42,78,0.5385,2.0,27.0,stok_aman,train
+Bahan Pokok,14,135,0.1037,-22.0,16.0,kurangi_order,train
+Minuman,12,125,0.0960,-18.0,24.0,kurangi_order,train
+Snack,10,140,0.0714,-25.0,14.0,kurangi_order,train
+Snack,16,115,0.1391,-12.0,22.0,kurangi_order,train
+Bahan Pokok,110,14,7.8571,21.0,19.0,restock_tinggi,test
+Minuman,54,24,2.2500,19.0,28.0,restock_tinggi,test
+Bahan Pokok,55,90,0.6111,4.0,20.0,stok_aman,test
+Snack,46,82,0.5610,5.0,28.0,stok_aman,test
+Minuman,13,130,0.1000,-20.0,25.0,kurangi_order,test
+Snack,11,138,0.0797,-24.0,15.0,kurangi_order,test
